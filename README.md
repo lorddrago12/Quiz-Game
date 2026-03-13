@@ -16,7 +16,7 @@ A lightweight JavaScript quiz game where the computer randomly selects questions
 
 ---
 
-## Overview
+## 📖 Overview
 
 This project simulates a quiz game where:
 - A **random question** is picked from a pool of trivia questions
